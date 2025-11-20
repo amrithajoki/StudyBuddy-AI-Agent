@@ -1,0 +1,14 @@
+{
+  "course_name": "Embedded Systems - Semester 4",
+  "topics": [
+    "Kinematics and Dynamics",
+    "Control Systems",
+    "Microcontrollers: ARM Cortex-M",
+    "Sensor Interfacing",
+    "Real-time Operating Systems"
+  ],
+  "preferences": {
+    "days_to_prepare": 7,
+    "daily_hours": 2
+  }
+}

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+requests
+aiohttp
+pydantic
+python-dotenv
+google-cloud-aiplatform>=1.111
