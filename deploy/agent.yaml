@@ -1,0 +1,16 @@
+# Demo agent config (template for ADK deployment)
+
+name: studybuddy-demo-agent
+description: Multi-agent study planner (demo mode)
+
+memory:
+  type: in-memory
+
+tools:
+  - name: web
+    type: mock
+  - name: pdf
+    type: mock
+
+runtime:
+  entrypoint: python scripts/run_demo.py
